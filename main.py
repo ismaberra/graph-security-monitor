@@ -74,8 +74,8 @@ def run_live_pipeline(severity: str | None = None) -> int:
             print(
                 "\n⚠️  Aucune alerte retournée par Graph API.\n"
                 "   C'est normal avec un tenant personnel vide (pas d'environnement enterprise).\n"
-                "   Le pipeline fonctionne correctement — il n'y a simplement rien à traiter.\n"
-                "   Utilisez --demo pour voir le pipeline avec des données simulées."
+                "   Le pipeline fonctionne correctement, il n'y a simplement rien à traiter.\n"
+                "   Utiliser --demo pour voir le pipeline avec des données simulées."
             )
 
         print("\n🔍 Enrichissement et scoring des alertes...")
